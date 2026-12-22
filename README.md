@@ -41,14 +41,14 @@ Vite and BrowserRouter use the root path (`/`) for the custom domain.
 - `src/components/` — reusable navigation, footer, buttons, cards, privacy demonstration, and flow diagram
 - `src/pages/` — Home, Download, Pricing, About, Privacy Policy, and the unknown-route page
 - `src/styles/global.css` — brand variables, layout, responsive styles, reduced motion
-- `src/config.js` — extension version, download URL, contact email
+- `src/config.js` — shared release versions for Pricing and Download, desktop download URLs, contact email
 - `src/App.jsx` — routes and page metadata
 - `scripts/create-pages.mjs` — static route entries
 - `public/favicon.svg` — IDIA favicon
 
-## V1 placeholders
+## Release information
 
-Set `extensionDownloadUrl` and `contactEmail` in `src/config.js` when the official release package and address are ready. Until then, those buttons display clear notices. Terms of Service is a reserved footer entry.
+Verify release assets before changing versions in `src/config.js`. Check the Chrome version against the Web Store listing, not the browser integration bundled with IORA for Mac. Update the platform descriptions in `src/pages/Pricing.jsx` if capabilities or system requirements change.
 
 The Privacy Policy is available at `/privacy/` (under the configured base path), linked from every page footer, with no login required. Its content and public privacy contact address are maintained in `src/pages/Privacy.jsx`, with page styles in `src/styles/privacy.css`. No analytics, tracking, cookies, or contact forms are added by the policy page.
 

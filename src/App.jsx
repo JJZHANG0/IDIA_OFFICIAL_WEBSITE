@@ -15,7 +15,7 @@ const metadata = {
   '/privacy': ['IDIA Privacy Policy', 'How the IDIA Chrome extension processes information, uses local browser storage, and protects user privacy. Last updated October 4, 2026.'],
   '/': ['IDIA by IORA — Privacy before the prompt', 'Protect your data before AI sees it. IDIA detects and protects sensitive information before you share text, files, or images with generative AI.'],
   '/download': ['Download IDIA — Your AI privacy layer', 'Download IORA for Apple silicon Macs, IDIA for Windows, or the IDIA Chrome extension.'],
-  '/pricing': ['Pricing — IDIA', 'Explore IDIA Free, upcoming Pro protection, and planned Enterprise capabilities.'],
+  '/pricing': ['Plans & pricing — IORA and IDIA', 'See what’s free in IORA for Mac and IDIA for Windows and Chrome, and what’s planned for Pro and Enterprise.'],
   '/about': ['About Us — IORA', 'Privacy should be built into how we use AI. Learn about IORA’s mission, the team behind IDIA, and our principles.'],
 };
 export default function App() {
