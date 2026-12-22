@@ -20,6 +20,8 @@
 .founder-portrait[aria-pressed="true"] .portrait-turn,
 .portrait-back { transform: rotateY(180deg); }
 .portrait-front, .portrait-back {
+  border: 1px solid #d5d8e4;
+  box-shadow: 0 10px 28px -18px #34416d50;
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
 }

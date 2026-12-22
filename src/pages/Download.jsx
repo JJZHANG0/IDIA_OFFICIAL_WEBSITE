@@ -15,13 +15,12 @@ const platforms = [
   {
     name: 'macOS',
     Icon: Command,
-    description: 'Thoughtful protection. At home on your Mac.',
+    description: 'IDIA for Mac is now called IORA. Requires a Mac with Apple silicon.',
     version: productConfig.macVersion,
-    target: 'macOS',
+    target: 'macOS 14+',
     href: productConfig.macDownloadUrl,
-    filename: 'IDIA-v1.1.3-build2026100425-beta.dmg',
     buttonLabel: 'Download for macOS',
-    release: 'IDIA for macOS · DMG download · Beta release',
+    release: 'DMG preview · Not notarized by Apple. macOS may block it.',
   },
   {
     name: 'Windows',
@@ -45,7 +44,7 @@ const platforms = [
 
 export default function Download() {
   return <div className="page-enter"><section className="container page-intro"><div className="eyebrow">YOUR NEXT STEP, MORE PRIVATE.</div><h1>Download IDIA</h1><p>Add a privacy layer between your data and generative AI.</p></section><section className="container platforms" aria-label="Download platforms">
-      {platforms.map(({ name, Icon, description, version, target, href, filename, buttonLabel, release, storeLabel }) => (
+      {platforms.map(({ name, Icon, description, version, target, href, buttonLabel, release, storeLabel }) => (
         <article className="platform-card" key={name}>
           <div className="platform-top">
             <span className="platform-icon"><Icon size={29} /></span>
@@ -58,7 +57,7 @@ export default function Download() {
             <p className="platform-release platform-store-label">{storeLabel}</p>
           ) : (
             <>
-              <Button href={href} download={filename}><DownloadIcon size={17} />{buttonLabel}</Button>
+              <Button href={href}><DownloadIcon size={17} />{buttonLabel}</Button>
               <p className="platform-release">{release}</p>
             </>
           )}

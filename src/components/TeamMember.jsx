@@ -18,7 +18,9 @@ export default function TeamMember({ photo, name, title, biography }) {
         }
       }}>
       <span className="portrait-turn">
-        <img className="portrait-front" src={photo.src} alt={photo.alt} loading="lazy" />
+        <img className="portrait-front" src={photo.src} srcSet={`${photo.small} 400w, ${photo.src} 800w`}
+          sizes="(max-width: 540px) 90vw, (max-width: 760px) 45vw, min(30vw, 400px)"
+          alt={photo.alt} loading="eager" decoding="async" />
         <span className="portrait-back" aria-hidden={!flipped}>
           <ShieldCheck className="portrait-shield" aria-hidden="true" />
           <strong className="portrait-name">{name}</strong>
